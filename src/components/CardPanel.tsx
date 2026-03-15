@@ -4,9 +4,18 @@ import { useReducer } from "react";
 import Card from "./Card";
 
 const VENUES = [
-  { name: "The Bloom Pavilion", imgSrc: "/img/bloom.jpg" },
-  { name: "Spark Space", imgSrc: "/img/sparkspace.jpg" },
-  { name: "The Grand Table", imgSrc: "/img/grandtable.jpg" },
+  {
+    name: "The Bloom Pavilion",
+    imgSrc: "https://images.unsplash.com/photo-1519225421980-715cb0215aed?w=400&q=80",
+  },
+  {
+    name: "Spark Space",
+    imgSrc: "https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&q=80",
+  },
+  {
+    name: "The Grand Table",
+    imgSrc: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=400&q=80",
+  },
 ] as const;
 
 function createInitialRatings(): Map<string, number> {
